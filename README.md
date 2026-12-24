@@ -1,5 +1,15 @@
 # man-life
 
+UNIX literature emerges organically from UNIX culture.
+
+This work is fiction. The commands shown herein are not executable.
+
+Clone, Fork, and Pull Requests are welcome.
+
+make love 💛
+
+---
+
 UNIX commands × Human life × Dark humor
 
 *The manual for life is not installed anywhere.*
